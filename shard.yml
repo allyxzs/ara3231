@@ -1,0 +1,10 @@
+name: ara3231
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Glassblowing Batch Estimator — estimates yield, losses and material per finished piece in a glassblowing batch (ARA 3231, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3231:
+    main: src/main.cr
